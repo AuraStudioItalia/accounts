@@ -1,0 +1,11 @@
+name = "accounts"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "myauraid-f03c6"
+ALLOWED_ROOT = "aurastudioitalia.it"
+
+# Segreti (NON metterli qui):
+#   npx wrangler secret put FIREBASE_CLIENT_EMAIL
+#   npx wrangler secret put FIREBASE_PRIVATE_KEY
